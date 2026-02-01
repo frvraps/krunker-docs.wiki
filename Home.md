@@ -1,5 +1,5 @@
 # What is this for?
-This is the GitHub repository for the **official** Krunker Editor Docs. Unlike many other official resources, this one is fully open source and welcomes contribution from community members. This project was founded and is managed by the Map Makers of Krunker admin team. We want to demystify the extensive set of editing tools. 
+This is the GitHub repository for the **official** Krunker Editor Docs. Unlike many other official resources, this one is fully open source and welcomes contribution from community members. This project was founded and is managed by the Map Makers of Krunker admin team. We want to demystify the extensive set of editing tools and make the esoteric sides of the editor accessible to anyone willing to look. It also serves as a valuable resource to our own helpers.
 
 # Contribution guidelines
 
