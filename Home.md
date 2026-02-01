@@ -15,11 +15,11 @@ The structure hierarchy is similar to semantic versioning. Majors are for sectio
 Markdown is the standard format for all documentation and user guides. Its main appeal is its human-readability and compatibility with HTML. There are specific guidelines for certain items.
 
 - When mentioning an **editor GUI item**, bold it, and refer to it by the *exact* name used in the editor. Preserve spelling errors, capitalization, etc. If referencing a GUI element in a different scope, writing out its entire path is preferred.
-	  *Ex:* "**Help > Controls > Movement > Speed** and set **Sprinting** to a higher value. A value of 300-400 will be sufficient for most large maps."
+> *Ex:* "**Help > Controls > Movement > Speed** and set **Sprinting** to a higher value. A value of 300-400 will be sufficient for most large maps."
 - At the bottom of each property description, leave one line of whitespace, followed by an inline code block for each of these pieces of information: input type (including data type), input range (if a range input), and the default value.
 - In headers, always use an ampersand (&) instead of a written "and," except in FAQ questions. Use standard capitalization and forgo punctuation unless for FAQ.
 - Use inline code blocks for references to object ID numbers, property values, etc.
-	  *Ex:* "Look at the start of the file. If it starts with `{"map":{"name":`, you tried to use the save file. The save file **cannot be used to host maps**. Use the export file instead. See 1.3.8."
+> *Ex:* "Look at the start of the file. If it starts with `{"map":{"name":`, you tried to use the save file. The save file **cannot be used to host maps**. Use the export file instead. See 1.3.8."
 - Cross reference other things by using the number, especially when referencing something niche.
 - Define terms **before** you use them, at least once in each section.
 - Do not put whitespace after headers. Content is to be directly under the headers.
@@ -28,9 +28,9 @@ Markdown is the standard format for all documentation and user guides. Its main 
 There are a few things to take note of when writing explanatory pieces.
 - State the purpose of the item.
 - Always provide examples of the purposes of an item.
-	  	*Ex:* "This is necessary in maps that are open to the void, and prevent infinite falls, allowing players to spawn back in."
+> *Ex:* "This is necessary in maps that are open to the void, and prevent infinite falls, allowing players to spawn back in."
 - State dependencies, if any.
-		*Ex:* "Determines if bullets interact with the object. **Collidable** must be enabled for this to have an effect."
+> *Ex:* "Determines if bullets interact with the object. **Collidable** must be enabled for this to have an effect."
 - Mention deleted features, but note that they are removed. If possible, specify removal update.
 - Use video examples when possible. Do not cite anything but official MMOK videos unless discussing something marginal, like THREE.js or Blender.
 
